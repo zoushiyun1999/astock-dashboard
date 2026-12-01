@@ -1,5 +1,13 @@
 window.SCREENER = [
   {
+    "date": "2026-12-01",
+    "runAt": "2026-12-01 15:10",
+    "fault": true,
+    "reason": "数据源（东财 push2delay 行情接口）在交易时段抓取失败，全市场 0 只，无法筛选。通常是上游网络/接口临时故障，不是\"没有符合条件个股\"。故障恢复后下一交易日会自动补录。",
+    "count": 0,
+    "list": []
+  },
+  {
     "date": "2026-11-30",
     "runAt": "2026-11-30 15:10",
     "count": 8,
@@ -404,80 +412,6 @@ window.SCREENER = [
           "openPct": 0,
           "buyRet": 0.14,
           "netRet": -0.06,
-          "locked": false,
-          "basis": "open-to-close",
-          "by": "hist"
-        }
-      }
-    ],
-    "warnings": []
-  },
-  {
-    "date": "2026-11-17",
-    "runAt": "2026-11-17 15:10",
-    "count": 2,
-    "criteria": {
-      "gain": "2.5%-7%",
-      "turnover": "2.5%-20%",
-      "cap": "20亿-500亿",
-      "volRatio": "≥1.5",
-      "yang": "≥2连阳",
-      "gain20": "≤25%（近 20 日）",
-      "aboveAvg": "≥95% 时间在分时均线上",
-      "exclude": "创业板/科创板/北交所/ST/退市"
-    },
-    "list": [
-      {
-        "code": "000062",
-        "name": "深圳华强",
-        "industry": "其他电子Ⅱ",
-        "price": 22.28,
-        "gain": 6.7,
-        "turnover": 5.72,
-        "volRatio": 2.89,
-        "cap": 233,
-        "yang": 2,
-        "gain20": 4.92,
-        "aboveRate": 96,
-        "sector": "",
-        "verify": {
-          "gain": -1.39,
-          "hit": false,
-          "price": 21.97,
-          "code": "000062",
-          "at": "2026-11-18",
-          "open": 21.61,
-          "openPct": -3.01,
-          "buyRet": 1.67,
-          "netRet": 1.46,
-          "locked": false,
-          "basis": "open-to-close",
-          "by": "hist"
-        }
-      },
-      {
-        "code": "002557",
-        "name": "洽洽食品",
-        "industry": "休闲食品",
-        "price": 20.28,
-        "gain": 3.68,
-        "turnover": 3.32,
-        "volRatio": 2.63,
-        "cap": 103,
-        "yang": 2,
-        "gain20": 1.88,
-        "aboveRate": 96,
-        "sector": "消费",
-        "verify": {
-          "gain": 3.35,
-          "hit": true,
-          "price": 20.96,
-          "code": "002557",
-          "at": "2026-11-18",
-          "open": 20.15,
-          "openPct": -0.64,
-          "buyRet": 4.02,
-          "netRet": 3.81,
           "locked": false,
           "basis": "open-to-close",
           "by": "hist"
