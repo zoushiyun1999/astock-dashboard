@@ -1,5 +1,5 @@
 window.REPORTS = {
-  "updatedAt": "2026-12-04 21:09",
+  "updatedAt": "2026-12-04 21:30",
   "calendar": [
     {
       "id": "3funfqv41gx",
@@ -998,7 +998,21 @@ window.REPORTS = {
                 "code": "300956",
                 "role": "观察",
                 "status": "4板+高位+特征",
-                "reason": "主线核心，高位震荡需谨慎"
+                "reason": "主线核心，高位震荡需谨慎",
+                "verify": {
+                  "gain": 4.09,
+                  "hit": true,
+                  "price": 8.91,
+                  "code": "300956",
+                  "at": "2026-11-30",
+                  "open": 8.59,
+                  "openPct": 0.35,
+                  "buyRet": 3.73,
+                  "netRet": 3.52,
+                  "locked": false,
+                  "basis": "open-to-close",
+                  "by": "hist"
+                }
               }
             ]
           },
@@ -1013,7 +1027,21 @@ window.REPORTS = {
                 "code": "001216",
                 "role": "观察",
                 "status": "4板+高位+特征",
-                "reason": "连板高标，退潮期不参与"
+                "reason": "连板高标，退潮期不参与",
+                "verify": {
+                  "gain": 4.1,
+                  "hit": true,
+                  "price": 16.01,
+                  "code": "001216",
+                  "at": "2026-11-30",
+                  "open": 15.28,
+                  "openPct": -0.65,
+                  "buyRet": 4.78,
+                  "netRet": 4.57,
+                  "locked": false,
+                  "basis": "open-to-close",
+                  "by": "hist"
+                }
               }
             ]
           },
@@ -1028,7 +1056,21 @@ window.REPORTS = {
                 "code": "300563",
                 "role": "观察",
                 "status": "2板+低位+特征",
-                "reason": "板块启动，关注低位首板"
+                "reason": "板块启动，关注低位首板",
+                "verify": {
+                  "gain": 13.51,
+                  "hit": true,
+                  "price": 20.5,
+                  "code": "300563",
+                  "at": "2026-11-30",
+                  "open": 18.15,
+                  "openPct": 0.5,
+                  "buyRet": 12.95,
+                  "netRet": 12.72,
+                  "locked": false,
+                  "basis": "open-to-close",
+                  "by": "hist"
+                }
               }
             ]
           },
@@ -1043,7 +1085,21 @@ window.REPORTS = {
                 "code": "603501",
                 "role": "观察",
                 "status": "2板+低位+特征",
-                "reason": "板块启动，关注龙头首板"
+                "reason": "板块启动，关注龙头首板",
+                "verify": {
+                  "gain": -2.67,
+                  "hit": false,
+                  "price": 84.19,
+                  "code": "603501",
+                  "at": "2026-11-30",
+                  "open": 86.5,
+                  "openPct": 0,
+                  "buyRet": -2.67,
+                  "netRet": -2.87,
+                  "locked": false,
+                  "basis": "open-to-close",
+                  "by": "hist"
+                }
               }
             ]
           }
@@ -1126,119 +1182,358 @@ window.REPORTS = {
             "code": "600715",
             "sector": "传媒",
             "status": "9板 高位 换手板",
-            "reason": "历史连板龙，国常会提及资本市场稳市，传媒板块龙头"
+            "reason": "历史连板龙，国常会提及资本市场稳市，传媒板块龙头",
+            "verify": {
+              "gain": 10.18,
+              "hit": true,
+              "price": 3.03,
+              "code": "600715",
+              "at": "2026-11-30",
+              "open": 2.66,
+              "openPct": -3.27,
+              "buyRet": 13.91,
+              "netRet": 13.68,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "大东方",
             "code": "600327",
             "sector": "零售",
             "status": "5板 高位 换手板",
-            "reason": "历史连板龙，零售板块代表"
+            "reason": "历史连板龙，零售板块代表",
+            "verify": {
+              "gain": 5.24,
+              "hit": true,
+              "price": 4.82,
+              "code": "600327",
+              "at": "2026-11-30",
+              "open": 4.56,
+              "openPct": -0.44,
+              "buyRet": 5.7,
+              "netRet": 5.49,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "赛福天",
             "code": "603028",
             "sector": "机械",
             "status": "4板 高位 换手板",
-            "reason": "历史连板龙，次新+工程机械"
+            "reason": "历史连板龙，次新+工程机械",
+            "verify": {
+              "gain": 3.25,
+              "hit": true,
+              "price": 6.35,
+              "code": "603028",
+              "at": "2026-11-30",
+              "open": 6.15,
+              "openPct": 0,
+              "buyRet": 3.25,
+              "netRet": 3.05,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "上海电影",
             "code": "601595",
             "sector": "影视",
             "status": "4板 高位 换手板",
-            "reason": "历史连板龙，消费板块活跃"
+            "reason": "历史连板龙，消费板块活跃",
+            "verify": {
+              "gain": 10.01,
+              "hit": true,
+              "price": 34.28,
+              "code": "601595",
+              "at": "2026-11-30",
+              "open": 30.1,
+              "openPct": -3.4,
+              "buyRet": 13.89,
+              "netRet": 13.66,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "东方环宇",
             "code": "603706",
             "sector": "燃气",
             "status": "3连板 高位 换手板",
-            "reason": "历史连板龙，地方燃气龙头"
+            "reason": "历史连板龙，地方燃气龙头",
+            "verify": {
+              "gain": 6.12,
+              "hit": true,
+              "price": 21.51,
+              "code": "603706",
+              "at": "2026-11-30",
+              "open": 20.22,
+              "openPct": -0.25,
+              "buyRet": 6.38,
+              "netRet": 6.17,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "金辰股份",
             "code": "603396",
             "sector": "光伏设备",
             "status": "3连板 高位 换手板",
-            "reason": "历史连板龙，光伏设备修复"
+            "reason": "历史连板龙，光伏设备修复",
+            "verify": {
+              "gain": 1.08,
+              "hit": true,
+              "price": 27.08,
+              "code": "603396",
+              "at": "2026-11-30",
+              "open": 26.01,
+              "openPct": -2.91,
+              "buyRet": 4.11,
+              "netRet": 3.91,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "广百股份",
             "code": "002187",
             "sector": "百货",
             "status": "2连板 高位 换手板",
-            "reason": "历史连板龙，消费复苏"
+            "reason": "历史连板龙，消费复苏",
+            "verify": {
+              "gain": 4.58,
+              "hit": true,
+              "price": 5.71,
+              "code": "002187",
+              "at": "2026-11-30",
+              "open": 5.45,
+              "openPct": -0.18,
+              "buyRet": 4.77,
+              "netRet": 4.56,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "光洋股份",
             "code": "002708",
             "sector": "轴承",
             "status": "13天7板 高位 换手板",
-            "reason": "历史连板龙，轴承+机器人概念"
+            "reason": "历史连板龙，轴承+机器人概念",
+            "verify": {
+              "gain": 10,
+              "hit": true,
+              "price": 28.15,
+              "code": "002708",
+              "at": "2026-11-30",
+              "open": 26.58,
+              "openPct": 3.87,
+              "buyRet": 5.91,
+              "netRet": 5.69,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "智微智能",
             "code": "001339",
             "sector": "硬件设备",
             "status": "6天3板 高位 换手板",
-            "reason": "近期连板，AI硬件+次新"
+            "reason": "近期连板，AI硬件+次新",
+            "verify": {
+              "gain": 10,
+              "hit": true,
+              "price": 59.97,
+              "code": "001339",
+              "at": "2026-11-30",
+              "open": 57.32,
+              "openPct": 5.14,
+              "buyRet": 4.62,
+              "netRet": 4.41,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "新华传媒",
             "code": "600825",
             "sector": "传媒",
             "status": "10板 高位 换手板",
-            "reason": "历史连板龙，传媒板块"
+            "reason": "历史连板龙，传媒板块",
+            "verify": {
+              "gain": 10.03,
+              "hit": true,
+              "price": 13.6,
+              "code": "600825",
+              "at": "2026-11-30",
+              "open": 13,
+              "openPct": 5.18,
+              "buyRet": 4.62,
+              "netRet": 4.41,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "全筑股份",
             "code": "603030",
             "sector": "装修",
             "status": "8天6板 高位 换手板",
-            "reason": "近期连板，智算概念"
+            "reason": "近期连板，智算概念",
+            "verify": {
+              "gain": 10.13,
+              "hit": true,
+              "price": 3.48,
+              "code": "603030",
+              "at": "2026-11-30",
+              "open": 3.48,
+              "openPct": 10.13,
+              "buyRet": 0,
+              "netRet": null,
+              "locked": true,
+              "basis": "open-to-close",
+              "by": "hist",
+              "note": "一字板·无法买入（剔除）"
+            }
           },
           {
             "name": "好当家",
             "code": "600467",
             "sector": "海洋生物",
             "status": "11天7板 高位 换手板",
-            "reason": "近期连板，海洋经济"
+            "reason": "近期连板，海洋经济",
+            "verify": {
+              "gain": 10,
+              "hit": true,
+              "price": 4.18,
+              "code": "600467",
+              "at": "2026-11-30",
+              "open": 3.69,
+              "openPct": -2.89,
+              "buyRet": 13.28,
+              "netRet": 13.05,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "金牛化工",
             "code": "600722",
             "sector": "化工",
             "status": "3连板 高位 换手板",
-            "reason": "近期连板，化工涨价"
+            "reason": "近期连板，化工涨价",
+            "verify": {
+              "gain": 4.62,
+              "hit": true,
+              "price": 15.86,
+              "code": "600722",
+              "at": "2026-11-30",
+              "open": 14.66,
+              "openPct": -3.3,
+              "buyRet": 8.19,
+              "netRet": 7.97,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "宏达高科",
             "code": "002144",
             "sector": "纺织",
             "status": "2连板 中位 换手板",
-            "reason": "近期连板，纺织服装"
+            "reason": "近期连板，纺织服装",
+            "verify": {
+              "gain": 10.01,
+              "hit": true,
+              "price": 12.09,
+              "code": "002144",
+              "at": "2026-11-30",
+              "open": 11.3,
+              "openPct": 2.82,
+              "buyRet": 6.99,
+              "netRet": 6.78,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "华瓷股份",
             "code": "001216",
             "sector": "陶瓷",
             "status": "4板+高位+抗跌",
-            "reason": "近期连板，出口概念"
+            "reason": "近期连板，出口概念",
+            "verify": {
+              "gain": 4.1,
+              "hit": true,
+              "price": 16.01,
+              "code": "001216",
+              "at": "2026-11-30",
+              "open": 15.28,
+              "openPct": -0.65,
+              "buyRet": 4.78,
+              "netRet": 4.57,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "英力股份",
             "code": "300956",
             "sector": "消费电子",
             "status": "4板+高位+特征",
-            "reason": "近期连板，笔记本代工"
+            "reason": "近期连板，笔记本代工",
+            "verify": {
+              "gain": 4.09,
+              "hit": true,
+              "price": 8.91,
+              "code": "300956",
+              "at": "2026-11-30",
+              "open": 8.59,
+              "openPct": 0.35,
+              "buyRet": 3.73,
+              "netRet": 3.52,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "韦尔股份",
             "code": "603501",
             "sector": "半导体",
             "status": "2板+低位+特征",
-            "reason": "近期连板，CIS芯片龙头"
+            "reason": "近期连板，CIS芯片龙头",
+            "verify": {
+              "gain": -2.67,
+              "hit": false,
+              "price": 84.19,
+              "code": "603501",
+              "at": "2026-11-30",
+              "open": 86.5,
+              "openPct": 0,
+              "buyRet": -2.67,
+              "netRet": -2.87,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           }
         ]
       },
@@ -1284,7 +1579,21 @@ window.REPORTS = {
                 "code": "002460",
                 "role": "观察",
                 "status": "高位震荡",
-                "reason": "固态电池核心标的，抗跌性强，关注分歧低吸机会。"
+                "reason": "固态电池核心标的，抗跌性强，关注分歧低吸机会。",
+                "verify": {
+                  "gain": -0.86,
+                  "hit": false,
+                  "price": 34.39,
+                  "code": "002460",
+                  "at": "2026-12-01",
+                  "open": 34.34,
+                  "openPct": -1.01,
+                  "buyRet": 0.15,
+                  "netRet": -0.05,
+                  "locked": false,
+                  "basis": "open-to-close",
+                  "by": "hist"
+                }
               }
             ]
           },
@@ -1299,7 +1608,21 @@ window.REPORTS = {
                 "code": "002085",
                 "role": "观察",
                 "status": "高位警惕",
-                "reason": "板块龙头，高位震荡风险加剧，需等待企稳信号。"
+                "reason": "板块龙头，高位震荡风险加剧，需等待企稳信号。",
+                "verify": {
+                  "gain": -2.64,
+                  "hit": false,
+                  "price": 8.12,
+                  "code": "002085",
+                  "at": "2026-12-01",
+                  "open": 8.3,
+                  "openPct": -0.48,
+                  "buyRet": -2.17,
+                  "netRet": -2.36,
+                  "locked": false,
+                  "basis": "open-to-close",
+                  "by": "hist"
+                }
               }
             ]
           },
@@ -1314,7 +1637,21 @@ window.REPORTS = {
                 "code": "002230",
                 "role": "接力",
                 "status": "启动",
-                "reason": "AI应用核心，今日放量突破，关注回踩确认后的买点。"
+                "reason": "AI应用核心，今日放量突破，关注回踩确认后的买点。",
+                "verify": {
+                  "gain": -1.99,
+                  "hit": false,
+                  "price": 35.93,
+                  "code": "002230",
+                  "at": "2026-12-01",
+                  "open": 36.34,
+                  "openPct": -0.87,
+                  "buyRet": -1.13,
+                  "netRet": -1.33,
+                  "locked": false,
+                  "basis": "open-to-close",
+                  "by": "hist"
+                }
               }
             ]
           },
@@ -1329,7 +1666,21 @@ window.REPORTS = {
                 "code": "688981",
                 "role": "跟风",
                 "status": "中位",
-                "reason": "半导体权重股，走势稳健，适合作为板块风向标跟涨。"
+                "reason": "半导体权重股，走势稳健，适合作为板块风向标跟涨。",
+                "verify": {
+                  "gain": -3.45,
+                  "hit": false,
+                  "price": 131,
+                  "code": "688981",
+                  "at": "2026-12-01",
+                  "open": 133,
+                  "openPct": -1.98,
+                  "buyRet": -1.5,
+                  "netRet": -1.7,
+                  "locked": false,
+                  "basis": "open-to-close",
+                  "by": "hist"
+                }
               }
             ]
           }
@@ -1412,84 +1763,252 @@ window.REPORTS = {
             "code": "603028",
             "sector": "工程机械",
             "status": "4板 高位 换手板",
-            "reason": "参股公司首颗试验星辰光一号01星转入在轨试验服务阶段"
+            "reason": "参股公司首颗试验星辰光一号01星转入在轨试验服务阶段",
+            "verify": {
+              "gain": -2.99,
+              "hit": false,
+              "price": 6.16,
+              "code": "603028",
+              "at": "2026-12-01",
+              "open": 6.22,
+              "openPct": -2.05,
+              "buyRet": -0.96,
+              "netRet": -1.16,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "文投控股",
             "code": "600715",
             "sector": "传媒",
             "status": "9板 高位 换手板",
-            "reason": "近期连板高度龙头"
+            "reason": "近期连板高度龙头",
+            "verify": {
+              "gain": -9.24,
+              "hit": false,
+              "price": 2.75,
+              "code": "600715",
+              "at": "2026-12-01",
+              "open": 3.08,
+              "openPct": 1.65,
+              "buyRet": -10.71,
+              "netRet": -10.89,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "大东方",
             "code": "600327",
             "sector": "商业百货",
             "status": "5板 高位 换手板",
-            "reason": "近期连板高度龙头"
+            "reason": "近期连板高度龙头",
+            "verify": {
+              "gain": -6.22,
+              "hit": false,
+              "price": 4.52,
+              "code": "600327",
+              "at": "2026-12-01",
+              "open": 4.99,
+              "openPct": 3.53,
+              "buyRet": -9.42,
+              "netRet": -9.6,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "上海电影",
             "code": "601595",
             "sector": "影视院线",
             "status": "4板 高位 换手板",
-            "reason": "近期连板高度龙头"
+            "reason": "近期连板高度龙头",
+            "verify": {
+              "gain": -4,
+              "hit": false,
+              "price": 32.91,
+              "code": "601595",
+              "at": "2026-12-01",
+              "open": 35,
+              "openPct": 2.1,
+              "buyRet": -5.97,
+              "netRet": -6.16,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "东方环宇",
             "code": "603706",
             "sector": "石油石化",
             "status": "3连板 高位 换手板",
-            "reason": "近期连板高度龙头"
+            "reason": "近期连板高度龙头",
+            "verify": {
+              "gain": -5.21,
+              "hit": false,
+              "price": 20.39,
+              "code": "603706",
+              "at": "2026-12-01",
+              "open": 21.02,
+              "openPct": -2.28,
+              "buyRet": -3,
+              "netRet": -3.19,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "金辰股份",
             "code": "603396",
             "sector": "光伏设备",
             "status": "3连板 高位 换手板",
-            "reason": "近期连板高度龙头"
+            "reason": "近期连板高度龙头",
+            "verify": {
+              "gain": -6.57,
+              "hit": false,
+              "price": 25.3,
+              "code": "603396",
+              "at": "2026-12-01",
+              "open": 26.46,
+              "openPct": -2.29,
+              "buyRet": -4.38,
+              "netRet": -4.58,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "广百股份",
             "code": "002187",
             "sector": "商业百货",
             "status": "2连板 高位 换手板",
-            "reason": "拟10.67亿元收购广百展贸58.35%股权"
+            "reason": "拟10.67亿元收购广百展贸58.35%股权",
+            "verify": {
+              "gain": -3.5,
+              "hit": false,
+              "price": 5.51,
+              "code": "002187",
+              "at": "2026-12-01",
+              "open": 5.9,
+              "openPct": 3.33,
+              "buyRet": -6.61,
+              "netRet": -6.8,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "金螳螂",
             "code": "002081",
             "sector": "装修装饰",
             "status": "3连板 高位 换手板",
-            "reason": "不从事半导体芯片设计、制造、封装测试等核心产业"
+            "reason": "不从事半导体芯片设计、制造、封装测试等核心产业",
+            "verify": {
+              "gain": 2.08,
+              "hit": true,
+              "price": 5.41,
+              "code": "002081",
+              "at": "2026-12-01",
+              "open": 5,
+              "openPct": -5.66,
+              "buyRet": 8.2,
+              "netRet": 7.98,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "中嘉博创",
             "code": "000889",
             "sector": "通信服务",
             "status": "3连板 高位 换手板",
-            "reason": "下属部分子公司经营范围包含算力相关业务，目前处于探索阶段"
+            "reason": "下属部分子公司经营范围包含算力相关业务，目前处于探索阶段",
+            "verify": {
+              "gain": 3.38,
+              "hit": true,
+              "price": 4.89,
+              "code": "000889",
+              "at": "2026-12-01",
+              "open": 4.99,
+              "openPct": 5.5,
+              "buyRet": -2,
+              "netRet": -2.2,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "华海诚科",
             "code": "688535",
             "sector": "半导体材料",
             "status": "2连板 高位 换手板",
-            "reason": "先进封装材料尚处研发验证阶段"
+            "reason": "先进封装材料尚处研发验证阶段",
+            "verify": {
+              "gain": 4.87,
+              "hit": true,
+              "price": 98.6,
+              "code": "688535",
+              "at": "2026-12-01",
+              "open": 101.22,
+              "openPct": 7.66,
+              "buyRet": -2.59,
+              "netRet": -2.78,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "润和软件",
             "code": "300339",
             "sector": "软件开发",
             "status": "2连板 高位 换手板",
-            "reason": "在智能物联业务中不具备芯片的自主设计研发、生产、制造能力"
+            "reason": "在智能物联业务中不具备芯片的自主设计研发、生产、制造能力",
+            "verify": {
+              "gain": -4.61,
+              "hit": false,
+              "price": 39.71,
+              "code": "300339",
+              "at": "2026-12-01",
+              "open": 40.01,
+              "openPct": -3.89,
+              "buyRet": -0.75,
+              "netRet": -0.95,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "华胜天成",
             "code": "600410",
             "sector": "计算机应用",
             "status": "2连板 高位 换手板",
-            "reason": "即便GDYN股价后续持续走高公司亦不会对已计提的减值准备予以冲回"
+            "reason": "即便GDYN股价后续持续走高公司亦不会对已计提的减值准备予以冲回",
+            "verify": {
+              "gain": 3.52,
+              "hit": true,
+              "price": 23.8,
+              "code": "600410",
+              "at": "2026-12-01",
+              "open": 24,
+              "openPct": 4.39,
+              "buyRet": -0.83,
+              "netRet": -1.03,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           }
         ]
       },
@@ -1535,14 +2054,42 @@ window.REPORTS = {
                 "code": "300750",
                 "role": "观察",
                 "status": "高位",
-                "reason": "板块核心，资金回流重点关注"
+                "reason": "板块核心，资金回流重点关注",
+                "verify": {
+                  "gain": -3.27,
+                  "hit": false,
+                  "price": 212.8,
+                  "code": "300750",
+                  "at": "2026-12-02",
+                  "open": 218.01,
+                  "openPct": -0.9,
+                  "buyRet": -2.39,
+                  "netRet": -2.58,
+                  "locked": false,
+                  "basis": "open-to-close",
+                  "by": "hist"
+                }
               },
               {
                 "name": "德方纳米",
                 "code": "300769",
                 "role": "接力",
                 "status": "高位",
-                "reason": "固态电池核心标的，关注修复"
+                "reason": "固态电池核心标的，关注修复",
+                "verify": {
+                  "gain": 1.35,
+                  "hit": true,
+                  "price": 31.48,
+                  "code": "300769",
+                  "at": "2026-12-02",
+                  "open": 31.11,
+                  "openPct": 0.16,
+                  "buyRet": 1.19,
+                  "netRet": 0.99,
+                  "locked": false,
+                  "basis": "open-to-close",
+                  "by": "hist"
+                }
               }
             ]
           },
@@ -1557,14 +2104,42 @@ window.REPORTS = {
                 "code": "300476",
                 "role": "可跟",
                 "status": "高位",
-                "reason": "铜缆前排标的，关注回踩低吸"
+                "reason": "铜缆前排标的，关注回踩低吸",
+                "verify": {
+                  "gain": 3.15,
+                  "hit": true,
+                  "price": 142.14,
+                  "code": "300476",
+                  "at": "2026-12-02",
+                  "open": 140.5,
+                  "openPct": 1.96,
+                  "buyRet": 1.17,
+                  "netRet": 0.97,
+                  "locked": false,
+                  "basis": "open-to-close",
+                  "by": "hist"
+                }
               },
               {
                 "name": "得润电子",
                 "code": "002055",
                 "role": "观察",
                 "status": "高位",
-                "reason": "板块前排，关注走势强弱"
+                "reason": "板块前排，关注走势强弱",
+                "verify": {
+                  "gain": 9.96,
+                  "hit": true,
+                  "price": 5.08,
+                  "code": "002055",
+                  "at": "2026-12-02",
+                  "open": 4.64,
+                  "openPct": 0.43,
+                  "buyRet": 9.48,
+                  "netRet": 9.26,
+                  "locked": false,
+                  "basis": "open-to-close",
+                  "by": "hist"
+                }
               }
             ]
           },
@@ -1579,7 +2154,21 @@ window.REPORTS = {
                 "code": "001216",
                 "role": "谨慎",
                 "status": "高位",
-                "reason": "4板高度，风险较大不追高"
+                "reason": "4板高度，风险较大不追高",
+                "verify": {
+                  "gain": -0.54,
+                  "hit": false,
+                  "price": 16.54,
+                  "code": "001216",
+                  "at": "2026-12-02",
+                  "open": 16.5,
+                  "openPct": -0.78,
+                  "buyRet": 0.24,
+                  "netRet": 0.04,
+                  "locked": false,
+                  "basis": "open-to-close",
+                  "by": "hist"
+                }
               }
             ]
           }
@@ -1659,119 +2248,359 @@ window.REPORTS = {
             "code": "000158",
             "sector": "华为鸿蒙/软件",
             "status": "未连板 中位",
-            "reason": "盘前人气股热度第一，华为鸿蒙概念龙头"
+            "reason": "盘前人气股热度第一，华为鸿蒙概念龙头",
+            "verify": {
+              "gain": 10.01,
+              "hit": true,
+              "price": 20.33,
+              "code": "000158",
+              "at": "2026-12-02",
+              "open": 20.33,
+              "openPct": 10.01,
+              "buyRet": 0,
+              "netRet": null,
+              "locked": true,
+              "basis": "open-to-close",
+              "by": "hist",
+              "note": "一字板·无法买入（剔除）"
+            }
           },
           {
             "name": "拓维信息",
             "code": "002261",
             "sector": "华为鸿蒙/算力",
             "status": "未连板 中位",
-            "reason": "盘前人气股热度第二，华为昇腾概念"
+            "reason": "盘前人气股热度第二，华为昇腾概念",
+            "verify": {
+              "gain": 10,
+              "hit": true,
+              "price": 30.7,
+              "code": "002261",
+              "at": "2026-12-02",
+              "open": 29.5,
+              "openPct": 5.7,
+              "buyRet": 4.07,
+              "netRet": 3.86,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "中国稀土",
             "code": "000831",
             "sector": "稀土永磁",
             "status": "未连板 中位",
-            "reason": "盘前人气股热度第三，稀土板块"
+            "reason": "盘前人气股热度第三，稀土板块",
+            "verify": {
+              "gain": 3.36,
+              "hit": true,
+              "price": 44.95,
+              "code": "000831",
+              "at": "2026-12-02",
+              "open": 43.98,
+              "openPct": 1.13,
+              "buyRet": 2.21,
+              "netRet": 2,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "九阳股份",
             "code": "002242",
             "sector": "小家电",
             "status": "未连板 中位",
-            "reason": "盘前人气股热度第四，小家电龙头"
+            "reason": "盘前人气股热度第四，小家电龙头",
+            "verify": {
+              "gain": -1.51,
+              "hit": false,
+              "price": 41.1,
+              "code": "002242",
+              "at": "2026-12-02",
+              "open": 41.3,
+              "openPct": -1.03,
+              "buyRet": -0.48,
+              "netRet": -0.68,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "超声电子",
             "code": "000823",
             "sector": "PCB/PCBA",
             "status": "未连板 中位",
-            "reason": "盘前人气股热度第五，PCB行业"
+            "reason": "盘前人气股热度第五，PCB行业",
+            "verify": {
+              "gain": -0.37,
+              "hit": false,
+              "price": 24.15,
+              "code": "000823",
+              "at": "2026-12-02",
+              "open": 24,
+              "openPct": -0.99,
+              "buyRet": 0.62,
+              "netRet": 0.42,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "证通电子",
             "code": "002197",
             "sector": "网络安全/金融IT",
             "status": "5板 高位 断板",
-            "reason": "公告显示5连板，澄清未与华为业务合作"
+            "reason": "公告显示5连板，澄清未与华为业务合作",
+            "verify": {
+              "gain": 10.01,
+              "hit": true,
+              "price": 10.33,
+              "code": "002197",
+              "at": "2026-12-02",
+              "open": 9.35,
+              "openPct": -0.43,
+              "buyRet": 10.48,
+              "netRet": 10.26,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "华胜天成",
             "code": "600410",
             "sector": "云计算/系统集成",
             "status": "未连板 中位",
-            "reason": "盘前人气股热度第二，云计算概念"
+            "reason": "盘前人气股热度第二，云计算概念",
+            "verify": {
+              "gain": 10,
+              "hit": true,
+              "price": 26.18,
+              "code": "600410",
+              "at": "2026-12-02",
+              "open": 24.87,
+              "openPct": 4.5,
+              "buyRet": 5.27,
+              "netRet": 5.06,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "华正新材",
             "code": "603186",
             "sector": "新材料/覆铜板",
             "status": "3连板 高位 换手板",
-            "reason": "公告显示3连板，澄清无未披露重大信息"
+            "reason": "公告显示3连板，澄清无未披露重大信息",
+            "verify": {
+              "gain": 4.18,
+              "hit": true,
+              "price": 157.89,
+              "code": "603186",
+              "at": "2026-12-02",
+              "open": 158.87,
+              "openPct": 4.82,
+              "buyRet": -0.62,
+              "netRet": -0.82,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "蔚蓝生物",
             "code": "603739",
             "sector": "生物制品",
             "status": "3连板 高位 换手板",
-            "reason": "公告显示3连板，澄清无未披露重大信息"
+            "reason": "公告显示3连板，澄清无未披露重大信息",
+            "verify": {
+              "gain": -1.43,
+              "hit": false,
+              "price": 13.74,
+              "code": "603739",
+              "at": "2026-12-02",
+              "open": 13.28,
+              "openPct": -4.73,
+              "buyRet": 3.46,
+              "netRet": 3.26,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "天创股份",
             "code": "603608",
             "sector": "纺织制造",
             "status": "3连板 高位 换手板",
-            "reason": "公告显示3连板，澄清不实信息"
+            "reason": "公告显示3连板，澄清不实信息",
+            "verify": {
+              "gain": 9.99,
+              "hit": true,
+              "price": 19.7,
+              "code": "603608",
+              "at": "2026-12-02",
+              "open": 19.7,
+              "openPct": 9.99,
+              "buyRet": 0,
+              "netRet": null,
+              "locked": true,
+              "basis": "open-to-close",
+              "by": "hist",
+              "note": "一字板·无法买入（剔除）"
+            }
           },
           {
             "name": "飞亚达",
             "code": "000026",
             "sector": "钟表珠宝",
             "status": "3连板 高位 换手板",
-            "reason": "公告显示3连板，澄清机器人业务占比低"
+            "reason": "公告显示3连板，澄清机器人业务占比低",
+            "verify": {
+              "gain": 3.63,
+              "hit": true,
+              "price": 27.42,
+              "code": "000026",
+              "at": "2026-12-02",
+              "open": 25.09,
+              "openPct": -5.18,
+              "buyRet": 9.29,
+              "netRet": 9.07,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "先导基电",
             "code": "600641",
             "sector": "氢能/燃料电池",
             "status": "3连板 高位 换手板",
-            "reason": "公告显示3连板，澄清SOFC业务未签订单"
+            "reason": "公告显示3连板，澄清SOFC业务未签订单",
+            "verify": {
+              "gain": 5.45,
+              "hit": true,
+              "price": 35.42,
+              "code": "600641",
+              "at": "2026-12-02",
+              "open": 34.55,
+              "openPct": 2.86,
+              "buyRet": 2.52,
+              "netRet": 2.31,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "金沃股份",
             "code": "300984",
             "sector": "精密加工",
             "status": "2连板 高位 换手板",
-            "reason": "公告显示2连板，澄清丝杠业务占比低"
+            "reason": "公告显示2连板，澄清丝杠业务占比低",
+            "verify": {
+              "gain": 2.88,
+              "hit": true,
+              "price": 38.6,
+              "code": "300984",
+              "at": "2026-12-02",
+              "open": 38.69,
+              "openPct": 3.12,
+              "buyRet": -0.23,
+              "netRet": -0.43,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "宇晶股份",
             "code": "002943",
             "sector": "半导体设备",
             "status": "3天2板 中位 换手板",
-            "reason": "公告显示3天2板，澄清业务占比低"
+            "reason": "公告显示3天2板，澄清业务占比低",
+            "verify": {
+              "gain": 0.71,
+              "hit": true,
+              "price": 27.14,
+              "code": "002943",
+              "at": "2026-12-02",
+              "open": 26.95,
+              "openPct": 0,
+              "buyRet": 0.71,
+              "netRet": 0.5,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "三未信安",
             "code": "688489",
             "sector": "网络安全",
             "status": "未连板 中位",
-            "reason": "连涨超30%，抗量子密码产品未规模化"
+            "reason": "连涨超30%，抗量子密码产品未规模化",
+            "verify": {
+              "gain": 8.33,
+              "hit": true,
+              "price": 34.45,
+              "code": "688489",
+              "at": "2026-12-02",
+              "open": 30.21,
+              "openPct": -5,
+              "buyRet": 14.04,
+              "netRet": 13.81,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "智明达",
             "code": "688636",
             "sector": "军工电子",
             "status": "未连板 中位",
-            "reason": "连涨超30%，特种领域订单受限"
+            "reason": "连涨超30%，特种领域订单受限",
+            "verify": {
+              "gain": 20,
+              "hit": true,
+              "price": 27,
+              "code": "688636",
+              "at": "2026-12-02",
+              "open": 22.5,
+              "openPct": 0,
+              "buyRet": 20,
+              "netRet": 19.76,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "钶锐锶",
             "code": "688827",
             "sector": "半导体设备",
             "status": "未连板 中位",
-            "reason": "连涨超30%，AI服务器等业务占比提升"
+            "reason": "连涨超30%，AI服务器等业务占比提升",
+            "verify": {
+              "gain": 3.52,
+              "hit": true,
+              "price": 121,
+              "code": "688827",
+              "at": "2026-12-02",
+              "open": 114.52,
+              "openPct": -2.02,
+              "buyRet": 5.66,
+              "netRet": 5.45,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           }
         ]
       },
@@ -1813,14 +2642,42 @@ window.REPORTS = {
                 "code": "603248",
                 "role": "接力",
                 "status": "4板+高位+抱团",
-                "reason": "高位连板龙头，市场核心辨识度"
+                "reason": "高位连板龙头，市场核心辨识度",
+                "verify": {
+                  "gain": 1.45,
+                  "hit": true,
+                  "price": 14.72,
+                  "code": "603248",
+                  "at": "2026-12-03",
+                  "open": 14.52,
+                  "openPct": 0.07,
+                  "buyRet": 1.38,
+                  "netRet": 1.17,
+                  "locked": false,
+                  "basis": "open-to-close",
+                  "by": "hist"
+                }
               },
               {
                 "name": "华瓷股份",
                 "code": "001216",
                 "role": "观察",
                 "status": "4板+高位+抱团",
-                "reason": "4板龙头之一，市场情绪风向标"
+                "reason": "4板龙头之一，市场情绪风向标",
+                "verify": {
+                  "gain": -1.81,
+                  "hit": false,
+                  "price": 16.24,
+                  "code": "001216",
+                  "at": "2026-12-03",
+                  "open": 16.41,
+                  "openPct": -0.79,
+                  "buyRet": -1.04,
+                  "netRet": -1.23,
+                  "locked": false,
+                  "basis": "open-to-close",
+                  "by": "hist"
+                }
               }
             ]
           }
@@ -1885,56 +2742,170 @@ window.REPORTS = {
             "code": "002261",
             "sector": "鸿蒙/华为",
             "status": "未连板 中位",
-            "reason": "盘前人气股排名靠前，华为鸿蒙生态相关"
+            "reason": "盘前人气股排名靠前，华为鸿蒙生态相关",
+            "verify": {
+              "gain": 0.59,
+              "hit": true,
+              "price": 30.88,
+              "code": "002261",
+              "at": "2026-12-03",
+              "open": 30,
+              "openPct": -2.28,
+              "buyRet": 2.93,
+              "netRet": 2.73,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "常山北明",
             "code": "000158",
             "sector": "鸿蒙/华为",
             "status": "未连板 中位",
-            "reason": "盘前人气股排名靠前，鸿蒙生态相关"
+            "reason": "盘前人气股排名靠前，鸿蒙生态相关",
+            "verify": {
+              "gain": 9.99,
+              "hit": true,
+              "price": 22.36,
+              "code": "000158",
+              "at": "2026-12-03",
+              "open": 22.36,
+              "openPct": 9.99,
+              "buyRet": 0,
+              "netRet": -0.2,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "江南化工",
             "code": "002226",
             "sector": "军工/化工",
             "status": "未连板 中位",
-            "reason": "盘前人气股排名靠前"
+            "reason": "盘前人气股排名靠前",
+            "verify": {
+              "gain": 10.06,
+              "hit": true,
+              "price": 6.78,
+              "code": "002226",
+              "at": "2026-12-03",
+              "open": 6.78,
+              "openPct": 10.06,
+              "buyRet": 0,
+              "netRet": null,
+              "locked": true,
+              "basis": "open-to-close",
+              "by": "hist",
+              "note": "一字板·无法买入（剔除）"
+            }
           },
           {
             "name": "北化股份",
             "code": "002246",
             "sector": "军工/化工",
             "status": "未连板 中位",
-            "reason": "盘前人气股排名靠前"
+            "reason": "盘前人气股排名靠前",
+            "verify": {
+              "gain": 10,
+              "hit": true,
+              "price": 24.74,
+              "code": "002246",
+              "at": "2026-12-03",
+              "open": 24.74,
+              "openPct": 10,
+              "buyRet": 0,
+              "netRet": null,
+              "locked": true,
+              "basis": "open-to-close",
+              "by": "hist",
+              "note": "一字板·无法买入（剔除）"
+            }
           },
           {
             "name": "华胜天成",
             "code": "600410",
             "sector": "华为/算力",
             "status": "未连板 中位",
-            "reason": "盘前人气股排名靠前，华为智算服务器相关"
+            "reason": "盘前人气股排名靠前，华为智算服务器相关",
+            "verify": {
+              "gain": -4.51,
+              "hit": false,
+              "price": 25,
+              "code": "600410",
+              "at": "2026-12-03",
+              "open": 25,
+              "openPct": -4.51,
+              "buyRet": 0,
+              "netRet": -0.2,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "证通电子",
             "code": "002197",
             "sector": "华为/算力",
             "status": "未连板 中位",
-            "reason": "盘前人气股排名靠前"
+            "reason": "盘前人气股排名靠前",
+            "verify": {
+              "gain": -5.81,
+              "hit": false,
+              "price": 9.73,
+              "code": "002197",
+              "at": "2026-12-03",
+              "open": 9.91,
+              "openPct": -4.07,
+              "buyRet": -1.82,
+              "netRet": -2.01,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "中京电子",
             "code": "002579",
             "sector": "PCB/消费电子",
             "status": "未连板 中位",
-            "reason": "盘前人气股排名靠前"
+            "reason": "盘前人气股排名靠前",
+            "verify": {
+              "gain": -10.01,
+              "hit": false,
+              "price": 20.13,
+              "code": "002579",
+              "at": "2026-12-03",
+              "open": 22.4,
+              "openPct": 0.13,
+              "buyRet": -10.13,
+              "netRet": -10.31,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "天智航",
             "code": "688277",
             "sector": "医疗/机器人",
             "status": "未连板 中位",
-            "reason": "骨科手术机器人产品通过美国FDA510(k)审查"
+            "reason": "骨科手术机器人产品通过美国FDA510(k)审查",
+            "verify": {
+              "gain": 0.84,
+              "hit": true,
+              "price": 13.28,
+              "code": "688277",
+              "at": "2026-12-03",
+              "open": 13.75,
+              "openPct": 4.4,
+              "buyRet": -3.42,
+              "netRet": -3.61,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           }
         ]
       },
@@ -1980,14 +2951,42 @@ window.REPORTS = {
                 "code": "603248",
                 "role": "接力",
                 "status": "4板+高位+风险",
-                "reason": "市场高度板，资金抱团核心标的。"
+                "reason": "市场高度板，资金抱团核心标的。",
+                "verify": {
+                  "gain": -5.57,
+                  "hit": false,
+                  "price": 13.9,
+                  "code": "603248",
+                  "at": "2026-12-04",
+                  "open": 14.79,
+                  "openPct": 0.48,
+                  "buyRet": -6.02,
+                  "netRet": -6.21,
+                  "locked": false,
+                  "basis": "open-to-close",
+                  "by": "hist"
+                }
               },
               {
                 "name": "华瓷股份",
                 "code": "001216",
                 "role": "接力",
                 "status": "4板+高位+风险",
-                "reason": "同身位高度板，作为机器人板块标杆。"
+                "reason": "同身位高度板，作为机器人板块标杆。",
+                "verify": {
+                  "gain": -7.27,
+                  "hit": false,
+                  "price": 15.06,
+                  "code": "001216",
+                  "at": "2026-12-04",
+                  "open": 16.14,
+                  "openPct": -0.62,
+                  "buyRet": -6.69,
+                  "netRet": -6.88,
+                  "locked": false,
+                  "basis": "open-to-close",
+                  "by": "hist"
+                }
               }
             ]
           },
@@ -2002,7 +3001,21 @@ window.REPORTS = {
                 "code": "000158",
                 "role": "观察",
                 "status": "3板+中军+换手",
-                "reason": "AI应用核心中军，走势强于板块。"
+                "reason": "AI应用核心中军，走势强于板块。",
+                "verify": {
+                  "gain": 8.18,
+                  "hit": true,
+                  "price": 24.19,
+                  "code": "000158",
+                  "at": "2026-12-04",
+                  "open": 23.32,
+                  "openPct": 4.29,
+                  "buyRet": 3.73,
+                  "netRet": 3.52,
+                  "locked": false,
+                  "basis": "open-to-close",
+                  "by": "hist"
+                }
               }
             ]
           },
@@ -2017,7 +3030,21 @@ window.REPORTS = {
                 "code": "300905",
                 "role": "可跟",
                 "status": "2板+首板+特征",
-                "reason": "固态电池前排龙头，人气较高。"
+                "reason": "固态电池前排龙头，人气较高。",
+                "verify": {
+                  "gain": -4.69,
+                  "hit": false,
+                  "price": 31.68,
+                  "code": "300905",
+                  "at": "2026-12-04",
+                  "open": 32.98,
+                  "openPct": -0.78,
+                  "buyRet": -3.94,
+                  "netRet": -4.13,
+                  "locked": false,
+                  "basis": "open-to-close",
+                  "by": "hist"
+                }
               }
             ]
           },
@@ -2032,7 +3059,21 @@ window.REPORTS = {
                 "code": "002085",
                 "role": "观察",
                 "status": "3板+中军+分歧",
-                "reason": "低空经济风向标，走势稳健。"
+                "reason": "低空经济风向标，走势稳健。",
+                "verify": {
+                  "gain": -2.05,
+                  "hit": false,
+                  "price": 8.13,
+                  "code": "002085",
+                  "at": "2026-12-04",
+                  "open": 8.32,
+                  "openPct": 0.24,
+                  "buyRet": -2.28,
+                  "netRet": -2.48,
+                  "locked": false,
+                  "basis": "open-to-close",
+                  "by": "hist"
+                }
               }
             ]
           }
@@ -2113,56 +3154,170 @@ window.REPORTS = {
             "code": "603232",
             "sector": "国产软件 / 量子科技",
             "status": "4天3板 高位 换手板",
-            "reason": "抗量子密码相关业务正处于市场推广初期"
+            "reason": "抗量子密码相关业务正处于市场推广初期",
+            "verify": {
+              "gain": 9.99,
+              "hit": true,
+              "price": 19.37,
+              "code": "603232",
+              "at": "2026-12-04",
+              "open": 19.37,
+              "openPct": 9.99,
+              "buyRet": 0,
+              "netRet": null,
+              "locked": true,
+              "basis": "open-to-close",
+              "by": "hist",
+              "note": "一字板·无法买入（剔除）"
+            }
           },
           {
             "name": "常山北明",
             "code": "000158",
             "sector": "华为概念 / 信创",
             "status": "3板+中军+换手",
-            "reason": "连板中军股，市场核心人气标"
+            "reason": "连板中军股，市场核心人气标",
+            "verify": {
+              "gain": 8.18,
+              "hit": true,
+              "price": 24.19,
+              "code": "000158",
+              "at": "2026-12-04",
+              "open": 23.32,
+              "openPct": 4.29,
+              "buyRet": 3.73,
+              "netRet": 3.52,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "电科网安",
             "code": "002268",
             "sector": "网络安全",
             "status": "未连板 中位",
-            "reason": "国产算力与网络安全双主线标的"
+            "reason": "国产算力与网络安全双主线标的",
+            "verify": {
+              "gain": 10.02,
+              "hit": true,
+              "price": 16.91,
+              "code": "002268",
+              "at": "2026-12-04",
+              "open": 16.91,
+              "openPct": 10.02,
+              "buyRet": 0,
+              "netRet": null,
+              "locked": true,
+              "basis": "open-to-close",
+              "by": "hist",
+              "note": "一字板·无法买入（剔除）"
+            }
           },
           {
             "name": "华胜天成",
             "code": "600410",
             "sector": "华为概念 / 数字经济",
             "status": "未连板 中位",
-            "reason": "盘前人气股，华为概念活跃股"
+            "reason": "盘前人气股，华为概念活跃股",
+            "verify": {
+              "gain": 10,
+              "hit": true,
+              "price": 27.5,
+              "code": "600410",
+              "at": "2026-12-04",
+              "open": 25.52,
+              "openPct": 2.08,
+              "buyRet": 7.76,
+              "netRet": 7.54,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "荣联科技",
             "code": "002202",
             "sector": "数字经济 / 信创",
             "status": "未连板 中位",
-            "reason": "盘前人气股，华为概念活跃股"
+            "reason": "盘前人气股，华为概念活跃股",
+            "verify": {
+              "gain": -4.04,
+              "hit": false,
+              "price": 13.06,
+              "code": "002202",
+              "at": "2026-12-04",
+              "open": 13.69,
+              "openPct": 0.59,
+              "buyRet": -4.6,
+              "netRet": -4.79,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "证通电子",
             "code": "002197",
             "sector": "国产软件 / 云计算",
             "status": "未连板 中位",
-            "reason": "盘前人气股，华为概念活跃股"
+            "reason": "盘前人气股，华为概念活跃股",
+            "verify": {
+              "gain": 4.01,
+              "hit": true,
+              "price": 10.12,
+              "code": "002197",
+              "at": "2026-12-04",
+              "open": 10,
+              "openPct": 2.77,
+              "buyRet": 1.2,
+              "netRet": 1,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "新亚制程",
             "code": "002388",
             "sector": "锂电池 / 有机硅",
             "status": "2连板 低位",
-            "reason": "半固态电池产品概念"
+            "reason": "半固态电池产品概念",
+            "verify": {
+              "gain": -10.03,
+              "hit": false,
+              "price": 5.56,
+              "code": "002388",
+              "at": "2026-12-04",
+              "open": 5.77,
+              "openPct": -6.63,
+              "buyRet": -3.64,
+              "netRet": -3.83,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           },
           {
             "name": "山石网科",
             "code": "688030",
             "sector": "网络安全",
             "status": "2连板 低位",
-            "reason": "抗量子密码能力受关注"
+            "reason": "抗量子密码能力受关注",
+            "verify": {
+              "gain": -1.18,
+              "hit": false,
+              "price": 20.16,
+              "code": "688030",
+              "at": "2026-12-04",
+              "open": 21,
+              "openPct": 2.94,
+              "buyRet": -4,
+              "netRet": -4.19,
+              "locked": false,
+              "basis": "open-to-close",
+              "by": "hist"
+            }
           }
         ]
       },

@@ -58,7 +58,21 @@ window.SCREENER = [
         "yang": 3,
         "gain20": -2.08,
         "aboveRate": 97,
-        "sector": "消费"
+        "sector": "消费",
+        "verify": {
+          "gain": -5.64,
+          "hit": false,
+          "price": 5.19,
+          "code": "000759",
+          "at": "2026-12-01",
+          "open": 5.41,
+          "openPct": -1.64,
+          "buyRet": -4.07,
+          "netRet": -4.26,
+          "locked": false,
+          "basis": "open-to-close",
+          "by": "hist"
+        }
       },
       {
         "code": "000066",
@@ -72,7 +86,21 @@ window.SCREENER = [
         "yang": 2,
         "gain20": 6.1,
         "aboveRate": 96,
-        "sector": "算力/AI"
+        "sector": "算力/AI",
+        "verify": {
+          "gain": -2.34,
+          "hit": false,
+          "price": 12.1,
+          "code": "000066",
+          "at": "2026-12-01",
+          "open": 12.3,
+          "openPct": -0.73,
+          "buyRet": -1.63,
+          "netRet": -1.82,
+          "locked": false,
+          "basis": "open-to-close",
+          "by": "hist"
+        }
       },
       {
         "code": "000523",
@@ -86,7 +114,21 @@ window.SCREENER = [
         "yang": 2,
         "gain20": 0,
         "aboveRate": 100,
-        "sector": ""
+        "sector": "",
+        "verify": {
+          "gain": -3.81,
+          "hit": false,
+          "price": 2.78,
+          "code": "000523",
+          "at": "2026-12-01",
+          "open": 2.86,
+          "openPct": -1.04,
+          "buyRet": -2.8,
+          "netRet": -2.99,
+          "locked": false,
+          "basis": "open-to-close",
+          "by": "hist"
+        }
       },
       {
         "code": "002226",
@@ -100,7 +142,21 @@ window.SCREENER = [
         "yang": 5,
         "gain20": 20.45,
         "aboveRate": 100,
-        "sector": "化工"
+        "sector": "化工",
+        "verify": {
+          "gain": 0.49,
+          "hit": true,
+          "price": 6.21,
+          "code": "002226",
+          "at": "2026-12-01",
+          "open": 6.1,
+          "openPct": -1.29,
+          "buyRet": 1.8,
+          "netRet": 1.6,
+          "locked": false,
+          "basis": "open-to-close",
+          "by": "hist"
+        }
       },
       {
         "code": "603708",
@@ -114,7 +170,21 @@ window.SCREENER = [
         "yang": 3,
         "gain20": 10.19,
         "aboveRate": 100,
-        "sector": "消费"
+        "sector": "消费",
+        "verify": {
+          "gain": -5.02,
+          "hit": false,
+          "price": 10.22,
+          "code": "603708",
+          "at": "2026-12-01",
+          "open": 10.5,
+          "openPct": -2.42,
+          "buyRet": -2.67,
+          "netRet": -2.86,
+          "locked": false,
+          "basis": "open-to-close",
+          "by": "hist"
+        }
       },
       {
         "code": "600666",
@@ -128,7 +198,21 @@ window.SCREENER = [
         "yang": 2,
         "gain20": 0.35,
         "aboveRate": 96,
-        "sector": ""
+        "sector": "",
+        "verify": {
+          "gain": -2.66,
+          "hit": false,
+          "price": 2.93,
+          "code": "600666",
+          "at": "2026-12-01",
+          "open": 2.99,
+          "openPct": -0.66,
+          "buyRet": -2.01,
+          "netRet": -2.2,
+          "locked": false,
+          "basis": "open-to-close",
+          "by": "hist"
+        }
       },
       {
         "code": "000635",
@@ -142,7 +226,21 @@ window.SCREENER = [
         "yang": 2,
         "gain20": 2.83,
         "aboveRate": 97,
-        "sector": "化工"
+        "sector": "化工",
+        "verify": {
+          "gain": -8.25,
+          "hit": false,
+          "price": 7.67,
+          "code": "000635",
+          "at": "2026-12-01",
+          "open": 8.23,
+          "openPct": -1.56,
+          "buyRet": -6.8,
+          "netRet": -6.99,
+          "locked": false,
+          "basis": "open-to-close",
+          "by": "hist"
+        }
       },
       {
         "code": "000912",
@@ -156,7 +254,21 @@ window.SCREENER = [
         "yang": 2,
         "gain20": 2.19,
         "aboveRate": 97,
-        "sector": ""
+        "sector": "",
+        "verify": {
+          "gain": -3.87,
+          "hit": false,
+          "price": 3.23,
+          "code": "000912",
+          "at": "2026-12-01",
+          "open": 3.29,
+          "openPct": -2.08,
+          "buyRet": -1.82,
+          "netRet": -2.02,
+          "locked": false,
+          "basis": "open-to-close",
+          "by": "hist"
+        }
       }
     ],
     "warnings": []
@@ -188,7 +300,21 @@ window.SCREENER = [
         "yang": 5,
         "gain20": 23.07,
         "aboveRate": 99,
-        "sector": ""
+        "sector": "",
+        "verify": {
+          "gain": 3.47,
+          "hit": true,
+          "price": 9.83,
+          "code": "603887",
+          "at": "2026-11-30",
+          "open": 9.15,
+          "openPct": -3.68,
+          "buyRet": 7.43,
+          "netRet": 7.22,
+          "locked": false,
+          "basis": "open-to-close",
+          "by": "hist"
+        }
       },
       {
         "code": "603360",
@@ -202,7 +328,21 @@ window.SCREENER = [
         "yang": 4,
         "gain20": 11.06,
         "aboveRate": 98,
-        "sector": ""
+        "sector": "",
+        "verify": {
+          "gain": 0.92,
+          "hit": true,
+          "price": 12.02,
+          "code": "603360",
+          "at": "2026-11-30",
+          "open": 11.48,
+          "openPct": -3.61,
+          "buyRet": 4.7,
+          "netRet": 4.49,
+          "locked": false,
+          "basis": "open-to-close",
+          "by": "hist"
+        }
       }
     ],
     "warnings": []
