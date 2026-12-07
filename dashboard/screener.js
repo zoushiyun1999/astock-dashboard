@@ -1,5 +1,107 @@
 window.SCREENER = [
   {
+    "date": "2026-12-07",
+    "runAt": "2026-12-07 15:10",
+    "count": 6,
+    "criteria": {
+      "gain": "2.5%-7%",
+      "turnover": "2.5%-20%",
+      "cap": "20亿-500亿",
+      "volRatio": "≥1.5",
+      "yang": "≥2连阳",
+      "gain20": "≤25%（近 20 日）",
+      "aboveAvg": "≥95% 时间在分时均线上",
+      "exclude": "创业板/科创板/北交所/ST/退市"
+    },
+    "list": [
+      {
+        "code": "600882",
+        "name": "妙可蓝多",
+        "industry": "饮料乳品",
+        "price": 20.07,
+        "gain": 6.64,
+        "turnover": 3.35,
+        "volRatio": 2.01,
+        "cap": 102,
+        "yang": 2,
+        "gain20": -8.46,
+        "aboveRate": 99,
+        "sector": "消费"
+      },
+      {
+        "code": "002043",
+        "name": "兔 宝 宝",
+        "industry": "装修建材",
+        "price": 13.78,
+        "gain": 6.41,
+        "turnover": 3.02,
+        "volRatio": 2.64,
+        "cap": 114,
+        "yang": 2,
+        "gain20": -3.21,
+        "aboveRate": 100,
+        "sector": ""
+      },
+      {
+        "code": "600258",
+        "name": "首旅酒店",
+        "industry": "酒店餐饮",
+        "price": 13.99,
+        "gain": 4.64,
+        "turnover": 3.03,
+        "volRatio": 2.13,
+        "cap": 156,
+        "yang": 2,
+        "gain20": -1.11,
+        "aboveRate": 98,
+        "sector": "消费"
+      },
+      {
+        "code": "600702",
+        "name": "舍得酒业",
+        "industry": "白酒Ⅱ",
+        "price": 31.31,
+        "gain": 4.58,
+        "turnover": 4.58,
+        "volRatio": 1.53,
+        "cap": 104,
+        "yang": 6,
+        "gain20": -10.49,
+        "aboveRate": 97,
+        "sector": ""
+      },
+      {
+        "code": "002668",
+        "name": "TCL智家",
+        "industry": "白色家电",
+        "price": 9.86,
+        "gain": 4.34,
+        "turnover": 2.87,
+        "volRatio": 2.71,
+        "cap": 107,
+        "yang": 2,
+        "gain20": 12.37,
+        "aboveRate": 99,
+        "sector": "消费"
+      },
+      {
+        "code": "600559",
+        "name": "老白干酒",
+        "industry": "白酒Ⅱ",
+        "price": 11.47,
+        "gain": 3.05,
+        "turnover": 2.74,
+        "volRatio": 1.56,
+        "cap": 105,
+        "yang": 6,
+        "gain20": -7.02,
+        "aboveRate": 97,
+        "sector": ""
+      }
+    ],
+    "warnings": []
+  },
+  {
     "date": "2026-12-04",
     "runAt": "2026-12-04 15:10",
     "fault": true,
@@ -419,13 +521,5 @@ window.SCREENER = [
       }
     ],
     "warnings": []
-  },
-  {
-    "date": "2026-11-23",
-    "runAt": "2026-11-23 15:10",
-    "fault": true,
-    "reason": "数据源（东财 push2delay 行情接口）在交易时段抓取失败，全市场 0 只，无法筛选。通常是上游网络/接口临时故障，不是\"没有符合条件个股\"。故障恢复后下一交易日会自动补录。",
-    "count": 0,
-    "list": []
   }
 ];
