@@ -124,7 +124,21 @@ window.SCREENER = [
         "yang": 2,
         "gain20": -8.46,
         "aboveRate": 99,
-        "sector": "消费"
+        "sector": "消费",
+        "verify": {
+          "gain": 6.33,
+          "hit": true,
+          "price": 21.34,
+          "code": "600882",
+          "at": "2026-12-08",
+          "open": 20.47,
+          "openPct": 1.99,
+          "buyRet": 4.25,
+          "netRet": 4.04,
+          "locked": false,
+          "basis": "open-to-close",
+          "by": "hist"
+        }
       },
       {
         "code": "002043",
@@ -138,7 +152,21 @@ window.SCREENER = [
         "yang": 2,
         "gain20": -3.21,
         "aboveRate": 100,
-        "sector": ""
+        "sector": "",
+        "verify": {
+          "gain": 2.76,
+          "hit": true,
+          "price": 14.16,
+          "code": "002043",
+          "at": "2026-12-08",
+          "open": 13.91,
+          "openPct": 0.94,
+          "buyRet": 1.8,
+          "netRet": 1.59,
+          "locked": false,
+          "basis": "open-to-close",
+          "by": "hist"
+        }
       },
       {
         "code": "600258",
@@ -152,7 +180,21 @@ window.SCREENER = [
         "yang": 2,
         "gain20": -1.11,
         "aboveRate": 98,
-        "sector": "消费"
+        "sector": "消费",
+        "verify": {
+          "gain": 1.43,
+          "hit": true,
+          "price": 14.19,
+          "code": "600258",
+          "at": "2026-12-08",
+          "open": 14.1,
+          "openPct": 0.79,
+          "buyRet": 0.64,
+          "netRet": 0.44,
+          "locked": false,
+          "basis": "open-to-close",
+          "by": "hist"
+        }
       },
       {
         "code": "600702",
@@ -166,7 +208,21 @@ window.SCREENER = [
         "yang": 6,
         "gain20": -10.49,
         "aboveRate": 97,
-        "sector": ""
+        "sector": "",
+        "verify": {
+          "gain": 0.93,
+          "hit": true,
+          "price": 31.6,
+          "code": "600702",
+          "at": "2026-12-08",
+          "open": 31.23,
+          "openPct": -0.26,
+          "buyRet": 1.18,
+          "netRet": 0.98,
+          "locked": false,
+          "basis": "open-to-close",
+          "by": "hist"
+        }
       },
       {
         "code": "002668",
@@ -180,7 +236,21 @@ window.SCREENER = [
         "yang": 2,
         "gain20": 12.37,
         "aboveRate": 99,
-        "sector": "消费"
+        "sector": "消费",
+        "verify": {
+          "gain": 0.41,
+          "hit": true,
+          "price": 9.9,
+          "code": "002668",
+          "at": "2026-12-08",
+          "open": 9.85,
+          "openPct": -0.1,
+          "buyRet": 0.51,
+          "netRet": 0.31,
+          "locked": false,
+          "basis": "open-to-close",
+          "by": "hist"
+        }
       },
       {
         "code": "600559",
@@ -194,7 +264,21 @@ window.SCREENER = [
         "yang": 6,
         "gain20": -7.02,
         "aboveRate": 97,
-        "sector": ""
+        "sector": "",
+        "verify": {
+          "gain": 0.26,
+          "hit": true,
+          "price": 11.5,
+          "code": "600559",
+          "at": "2026-12-08",
+          "open": 11.46,
+          "openPct": -0.09,
+          "buyRet": 0.35,
+          "netRet": 0.15,
+          "locked": false,
+          "basis": "open-to-close",
+          "by": "hist"
+        }
       }
     ],
     "warnings": []
