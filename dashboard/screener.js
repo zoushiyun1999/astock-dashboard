@@ -1,5 +1,79 @@
 window.SCREENER = [
   {
+    "date": "2026-12-11",
+    "runAt": "2026-12-11 15:10",
+    "count": 4,
+    "criteria": {
+      "gain": "2.5%-7%",
+      "turnover": "2.5%-20%",
+      "cap": "20亿-500亿",
+      "volRatio": "≥1.5",
+      "yang": "≥2连阳",
+      "gain20": "≤25%（近 20 日）",
+      "aboveAvg": "≥95% 时间在分时均线上",
+      "exclude": "创业板/科创板/北交所/ST/退市"
+    },
+    "list": [
+      {
+        "code": "002746",
+        "name": "仙坛股份",
+        "industry": "养殖业",
+        "price": 6.35,
+        "gain": 5.83,
+        "turnover": 8.81,
+        "volRatio": 2.89,
+        "cap": 55,
+        "yang": 7,
+        "gain20": -8.54,
+        "aboveRate": 100,
+        "sector": ""
+      },
+      {
+        "code": "002327",
+        "name": "富安娜",
+        "industry": "服装家纺",
+        "price": 5.87,
+        "gain": 4.82,
+        "turnover": 5.43,
+        "volRatio": 3.81,
+        "cap": 49,
+        "yang": 4,
+        "gain20": 3.13,
+        "aboveRate": 98,
+        "sector": ""
+      },
+      {
+        "code": "603662",
+        "name": "柯力传感",
+        "industry": "通用设备",
+        "price": 62.78,
+        "gain": 4.22,
+        "turnover": 10,
+        "volRatio": 2.09,
+        "cap": 177,
+        "yang": 3,
+        "gain20": 10.13,
+        "aboveRate": 98,
+        "sector": ""
+      },
+      {
+        "code": "603025",
+        "name": "大豪科技",
+        "industry": "自动化设备",
+        "price": 14.45,
+        "gain": 3.07,
+        "turnover": 3.91,
+        "volRatio": 1.75,
+        "cap": 161,
+        "yang": 3,
+        "gain20": 16.64,
+        "aboveRate": 95,
+        "sector": ""
+      }
+    ],
+    "warnings": []
+  },
+  {
     "date": "2026-12-10",
     "runAt": "2026-12-10 15:10",
     "fault": true,
@@ -391,80 +465,6 @@ window.SCREENER = [
           "openPct": -2.08,
           "buyRet": -1.82,
           "netRet": -2.02,
-          "locked": false,
-          "basis": "open-to-close",
-          "by": "hist"
-        }
-      }
-    ],
-    "warnings": []
-  },
-  {
-    "date": "2026-11-27",
-    "runAt": "2026-11-27 15:10",
-    "count": 2,
-    "criteria": {
-      "gain": "2.5%-7%",
-      "turnover": "2.5%-20%",
-      "cap": "20亿-500亿",
-      "volRatio": "≥1.5",
-      "yang": "≥2连阳",
-      "gain20": "≤25%（近 20 日）",
-      "aboveAvg": "≥95% 时间在分时均线上",
-      "exclude": "创业板/科创板/北交所/ST/退市"
-    },
-    "list": [
-      {
-        "code": "603887",
-        "name": "城地香江",
-        "industry": "IT服务Ⅱ",
-        "price": 9.5,
-        "gain": 6.62,
-        "turnover": 19.26,
-        "volRatio": 1.71,
-        "cap": 57,
-        "yang": 5,
-        "gain20": 23.07,
-        "aboveRate": 99,
-        "sector": "",
-        "verify": {
-          "gain": 3.47,
-          "hit": true,
-          "price": 9.83,
-          "code": "603887",
-          "at": "2026-11-30",
-          "open": 9.15,
-          "openPct": -3.68,
-          "buyRet": 7.43,
-          "netRet": 7.22,
-          "locked": false,
-          "basis": "open-to-close",
-          "by": "hist"
-        }
-      },
-      {
-        "code": "603360",
-        "name": "百傲化学",
-        "industry": "农化制品",
-        "price": 11.91,
-        "gain": 5.87,
-        "turnover": 8.57,
-        "volRatio": 1.89,
-        "cap": 84,
-        "yang": 4,
-        "gain20": 11.06,
-        "aboveRate": 98,
-        "sector": "",
-        "verify": {
-          "gain": 0.92,
-          "hit": true,
-          "price": 12.02,
-          "code": "603360",
-          "at": "2026-11-30",
-          "open": 11.48,
-          "openPct": -3.61,
-          "buyRet": 4.7,
-          "netRet": 4.49,
           "locked": false,
           "basis": "open-to-close",
           "by": "hist"
